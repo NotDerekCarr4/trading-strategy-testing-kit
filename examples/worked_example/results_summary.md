@@ -51,6 +51,7 @@ Example thresholds for this made-up example only.
 
 - Synthetic prices from a random walk have no real momentum to find, so a failure here is expected and says nothing about momentum in real markets.
 - One made-up asset, one cost level.
+- The signal and the fill use the same close, which is a simplification: in practice you'd need the signal just before the close. A stricter test would fill at the next open or close.
 - A pass on past data does not mean the strategy will make money.
 
 ## Decision
