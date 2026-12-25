@@ -1,0 +1,8 @@
+{
+  "note": "Example thresholds for the made-up worked example only. Fill in your own.",
+  "periods_per_year": 252,
+  "min_excess_cagr": 0.0,
+  "min_excess_sharpe": 0.0,
+  "max_drawdown_floor": -0.35,
+  "max_drawdown_vs_benchmark_multiple": null
+}

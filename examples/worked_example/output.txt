@@ -1,0 +1,34 @@
+WORKED EXAMPLE - SYNTHETIC DATA, MADE-UP RULE. Not a real strategy.
+
+1. Rules lock check: UNCHANGED: preregistration.md matches the lock from 2026-12-24T20:04:13-05:00
+   Synthetic prices: 2012-01-03 to 2024-12-31, 3391 business days
+2. Rules-conformance check: PASS
+   lookback  3 months: changes outside month-end = 0, lookahead rows = 0
+   lookback  6 months: changes outside month-end = 0, lookahead rows = 0
+   lookback 12 months: changes outside month-end = 0, lookahead rows = 0
+   (for contrast, the deliberately broken daily version changes outside month-end on 145 days,
+    and the deliberately peeking version fails the lookahead check on 648 checked rows)
+
+3. In-sample 2013-01-01 to 2019-12-31, after 10 bps per side:
+   benchmark (buy and hold the synthetic asset): CAGR 5.41%, Sharpe 0.407, max drawdown -25.93%
+   lookback  3 months: CAGR -0.49%, Sharpe 0.027, max drawdown -34.16%
+   lookback  6 months: CAGR -1.24%, Sharpe -0.034, max drawdown -34.58%
+   lookback 12 months: CAGR -1.35%, Sharpe -0.037, max drawdown -33.97%
+   in-sample pick (highest in-sample Sharpe): lookback 3 months
+
+4. Out-of-sample 2020-01-01 to 2024-12-31, pick only (lookback 3 months):
+   strategy:  CAGR -0.80%, Sharpe -0.001, max drawdown -32.00%
+   benchmark: CAGR 12.86%, Sharpe 0.824, max drawdown -19.93%
+   trial log: 4 rows, 3 trials
+
+5. Pass bar on the out-of-sample period (example thresholds, see pass_bar.json):
+                     strategy   benchmark
+   CAGR                -0.80%      12.86%
+   Sharpe              -0.001       0.824
+   max drawdown       -32.00%     -19.93%
+   
+   FAIL  min_excess_cagr: value -0.1367, threshold 0.0 (strategy CAGR minus benchmark CAGR)
+   FAIL  min_excess_sharpe: value -0.8247, threshold 0.0 (strategy Sharpe minus benchmark Sharpe)
+   PASS  max_drawdown_floor: value -0.3200, threshold -0.35 (strategy max drawdown must be no worse than this (e.g. -0.25))
+   
+   OVERALL: FAIL

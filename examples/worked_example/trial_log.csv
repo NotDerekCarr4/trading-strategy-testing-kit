@@ -1,0 +1,5 @@
+trial,date,study,variant,rules_file,rules_sha256,period,outcome,selected,counts_as_trial,running_total,notes
+1,2026-12-24,made-up monthly momentum (synthetic),lookback 3 months,examples/worked_example/preregistration.md,1174e3fcbad47a9ebbf9668a8fb6852cf5e34f6a822537efa1564e793150f2c9,in-sample,"Sharpe 0.027, CAGR -0.49%",yes,yes,1,made-up example
+2,2026-12-24,made-up monthly momentum (synthetic),lookback 6 months,examples/worked_example/preregistration.md,1174e3fcbad47a9ebbf9668a8fb6852cf5e34f6a822537efa1564e793150f2c9,in-sample,"Sharpe -0.034, CAGR -1.24%",no,yes,2,made-up example
+3,2026-12-24,made-up monthly momentum (synthetic),lookback 12 months,examples/worked_example/preregistration.md,1174e3fcbad47a9ebbf9668a8fb6852cf5e34f6a822537efa1564e793150f2c9,in-sample,"Sharpe -0.037, CAGR -1.35%",no,yes,3,made-up example
+4,2026-12-24,made-up monthly momentum (synthetic),lookback 3 months,examples/worked_example/preregistration.md,1174e3fcbad47a9ebbf9668a8fb6852cf5e34f6a822537efa1564e793150f2c9,out-of-sample,"Sharpe -0.001, CAGR -0.80%",no,no,3,same variant as the in-sample pick; not a new trial

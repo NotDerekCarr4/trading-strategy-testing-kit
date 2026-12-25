@@ -1,0 +1,8 @@
+{
+  "note": "Fill in your own thresholds before running the test. null skips a check. Decimals: 0.01 = 1%.",
+  "periods_per_year": 252,
+  "min_excess_cagr": null,
+  "min_excess_sharpe": null,
+  "max_drawdown_floor": null,
+  "max_drawdown_vs_benchmark_multiple": null
+}
