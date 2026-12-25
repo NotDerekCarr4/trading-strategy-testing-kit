@@ -45,7 +45,7 @@ Example thresholds for this made-up example only.
 
 ## Departures from the preregistration
 
-- None, except that the harsher cost case listed as "not run in this small example" was not run.
+- None. The preregistration said the harsher cost case would not be run in this small example, and it was not.
 
 ## Limits
 
