@@ -1,6 +1,6 @@
 # Trading strategy testing kit
 
-I'm NDC4, a manual stock trader learning to use automated trading systems, built around clear rules and market techniques, to develop alpha (returns that beat the market). This repo is a set of blank templates and small scripts for testing a trading idea without fooling yourself. It goes with my other repo, [trading-strategies-tested](https://github.com/NotDerekCarr4/trading-strategies-tested), which has the lessons I learned and the results of tests that failed. This one is the paperwork and the checks, ready to copy.
+This repo is a set of blank templates and small scripts for testing a trading idea without fooling yourself. It goes with my other repo, [trading-strategies-tested](https://github.com/NotDerekCarr4/trading-strategies-tested), which has the lessons I learned and the results of tests that failed. This one is the paperwork and the checks, ready to copy.
 
 Passing everything in this kit does not mean a strategy will make money. It only means the test was set up so the result is harder to fool yourself with.
 
